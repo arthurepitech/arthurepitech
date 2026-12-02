@@ -72,7 +72,7 @@ Exchange year at California State University San Marcos: computer security, netw
 
 | Project | What it is | Code | Live site |
 | --- | --- | --- | --- |
-| **Project Legacy** | A team of four taking over a to-do app full of problems and handing it on clean and secure: a GitHub Project board, every change in a pull request reviewed by a teammate, 17 decision records so another team can pick it up, and the CI I mostly wrote (nine checks behind a SonarCloud quality gate). | [GitHub](https://github.com/Project-Legacy-22/Project-Legacy)<br>[Project board](https://github.com/orgs/Project-Legacy-22/projects/1) | [project-legacy-web-five.vercel.app](https://project-legacy-web-five.vercel.app)<br>*The look of the app was not the goal: the work is in the repository.* |
+| **Project Legacy** | A team of six taking over a to-do app full of problems and handing it on clean and secure: a GitHub Project board, every change in a pull request reviewed by a teammate, 22 decision records so another team can pick it up, and the CI I mostly wrote (nine checks behind a SonarCloud quality gate). | [GitHub](https://github.com/Project-Legacy-22/Project-Legacy)<br>[Project board](https://github.com/orgs/Project-Legacy-22/projects/1) | [project-legacy-web-five.vercel.app](https://project-legacy-web-five.vercel.app)<br>*The look of the app was not the goal: the work is in the repository.* |
 
 ### Personal projects
 
