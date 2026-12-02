@@ -20,10 +20,10 @@ automatically; their state is on the [status page](https://status.adsdevelopment
 | --- | ---: | ---: | ---: |
 | [Year 1 (2022 to 2023)](#year-1-2022-to-2023) | 6 | 0 | 4 |
 | [Year 2 (2023 to 2024)](#year-2-2023-to-2024) | 7 | 0 | 3 |
-| [Year 3 (2024 to 2025)](#year-3-2024-to-2025) | 2 | 0 | 1 |
+| [Year 3 (2024 to 2025)](#year-3-2024-to-2025) | 3 | 0 | 2 |
 | [Year 4 (2025 to 2026)](#year-4-2025-to-2026) | 0 | 0 | 0 |
 | [Year 5 (2026 to 2027)](#year-5-2026-to-2027) | 1 | 3 | 4 |
-| **Total** | **16** | **3** | **12** |
+| **Total** | **17** | **3** | **13** |
 
 ### Year 1 (2022 to 2023)
 
@@ -54,11 +54,12 @@ automatically; their state is on the [status page](https://status.adsdevelopment
 
 ### Year 3 (2024 to 2025)
 
-*Functional programming in Haskell, and DevOps.*
+*Functional programming in Haskell, AI and DevOps.*
 
 | Project | What it is | Code | Live site |
 | --- | --- | --- | --- |
 | **GLaDOS** | A Lisp that behaves like Chez Scheme, and a language compiled to bytecode for a virtual machine, in Haskell, running in the browser. | [GitHub](https://github.com/arthurepitech/glados) | [glados.adsdevelopment.site](https://glados.adsdevelopment.site) |
+| **Gomoku** | A Gomoku AI in C++20 (PVS, Zobrist transposition table, VCF threat solver) implementing the Piskvork protocol and running in the browser with WebAssembly. | [GitHub](https://github.com/arthurepitech/gomoku) | [gomoku.adsdevelopment.site](https://gomoku.adsdevelopment.site) |
 | **Whanos** | Detects the language of a repository, builds its image and deploys it on Kubernetes, with Jenkins, Ansible and k3s. | [GitHub](https://github.com/arthurepitech/whanos) |  |
 
 ### Year 4 (2025 to 2026)

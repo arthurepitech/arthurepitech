@@ -26,7 +26,7 @@ focus = "Unix system programming, network servers, object oriented C++ and a fir
 [[year]]
 number = 3
 start = 2024
-focus = "Functional programming in Haskell, and DevOps."
+focus = "Functional programming in Haskell, AI and DevOps."
 
 [[year]]
 number = 4
@@ -160,6 +160,15 @@ date = "2024-11"
 repo = "arthurepitech/glados"
 demo = "https://glados.adsdevelopment.site"
 summary = "A Lisp that behaves like Chez Scheme, and a language compiled to bytecode for a virtual machine, in Haskell, running in the browser."
+
+[[project]]
+name = "Gomoku"
+kind = "school"
+year = 3
+date = "2024-10"
+repo = "arthurepitech/gomoku"
+demo = "https://gomoku.adsdevelopment.site"
+summary = "A Gomoku AI in C++20 (PVS, Zobrist transposition table, VCF threat solver) implementing the Piskvork protocol and running in the browser with WebAssembly."
 
 [[project]]
 name = "Whanos"
