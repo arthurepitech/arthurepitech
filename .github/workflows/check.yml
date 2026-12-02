@@ -1,0 +1,50 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  readme:
+    name: The README matches projects.toml
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          persist-credentials: false
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: README.md is what projects.toml gives
+        run: python3 scripts/render.py --check
+
+  lint:
+    name: Lint and types
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          persist-credentials: false
+      - name: Ruff
+        run: pipx run ruff==0.17.2 check scripts tests && pipx run ruff==0.17.2 format --check scripts tests
+      - name: mypy --strict
+        run: pipx run mypy==2.4.1 scripts/render.py tests/test_render.py
+
+  links:
+    name: Every repository is public and every site answers
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@08eba0b27e820071cde6df949e0beb9ba4906955 # v4.3.0
+        with:
+          persist-credentials: false
+      - name: Repositories and live sites
+        run: python3 scripts/render.py --links
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

@@ -1,0 +1,210 @@
+# Every project shown on the profile README, by year of study: the source the README is written
+# from, and later the portfolio's timeline.
+#
+# To add a project: add a [[project]] entry below, then run `python3 scripts/render.py`, which
+# rewrites the project sections of README.md. `python3 scripts/render.py --summary` prints how
+# many projects and live sites each year has; `--links` checks every repository and site.
+#
+# [[year]]     number, start (the calendar year it starts in, in September), focus, note
+#              (the note is shown instead of a table when a year has no project)
+# [[project]]  name, kind ("school" or "personal"), year (its number), summary (one sentence),
+#              repo ("owner/name", left out when the code is private), demo (https address),
+#              date ("YYYY-MM" it started, when known), demo_note (shown under the site's link),
+#              links (other pages, shown under the code: [{ label, url }]).
+#              Every project has a repo, a demo or both.
+
+[[year]]
+number = 1
+start = 2022
+focus = "C from the ground up: the standard functions, Unix tools and a first game."
+
+[[year]]
+number = 2
+start = 2023
+focus = "Unix system programming, network servers, object oriented C++ and a first DevOps module."
+
+[[year]]
+number = 3
+start = 2024
+focus = "Functional programming in Haskell, and DevOps."
+
+[[year]]
+number = 4
+start = 2025
+focus = "Exchange year abroad."
+note = "Exchange year at California State University San Marcos: computer security, networks, programming languages and web programming, taught in English."
+
+[[year]]
+number = 5
+start = 2026
+focus = "Taking over legacy code, cloud native infrastructure and cyber defense."
+
+# Year 1
+
+[[project]]
+name = "my_printf"
+kind = "school"
+year = 1
+repo = "arthurepitech/my_printf"
+demo = "https://printf.adsdevelopment.site"
+summary = "printf rewritten in C, byte identical to glibc on 884,736 flag combinations, with a playground in the browser."
+
+[[project]]
+name = "my_ls"
+kind = "school"
+year = 1
+repo = "arthurepitech/my_ls"
+demo = "https://ls.adsdevelopment.site"
+summary = "ls rewritten in C, identical to GNU ls on 160 recorded cases, running in the browser with WebAssembly."
+
+[[project]]
+name = "my_sokoban"
+kind = "school"
+year = 1
+repo = "arthurepitech/sokoban"
+demo = "https://sokoban.adsdevelopment.site"
+summary = "The box pushing puzzle in C and ncurses, playable in the browser, where a game ends as soon as it is proven lost."
+
+[[project]]
+name = "antman"
+kind = "school"
+year = 1
+date = "2023-01"
+repo = "arthurepitech/antman"
+demo = "https://antman.adsdevelopment.site"
+summary = "A lossless file compressor in C (range coder, LZ77, an image model for PPM), running in the browser."
+
+[[project]]
+name = "BSQ"
+kind = "school"
+year = 1
+repo = "arthurepitech/BSQ"
+summary = "Finds the biggest square free of obstacles in a map, in C."
+
+[[project]]
+name = "my_hunter"
+kind = "school"
+year = 1
+date = "2023-01"
+repo = "arthurepitech/hunter"
+summary = "A 2D shooting game in C with CSFML."
+
+# Year 2
+
+[[project]]
+name = "nm and objdump"
+kind = "school"
+year = 2
+date = "2024-02"
+repo = "arthurepitech/nm-objdump"
+demo = "https://nm-objdump.adsdevelopment.site"
+summary = "The ELF tools rewritten in C, identical to GNU binutils, also running in the browser."
+
+[[project]]
+name = "strace"
+kind = "school"
+year = 2
+date = "2024-03"
+repo = "arthurepitech/strace"
+demo = "https://strace.adsdevelopment.site"
+summary = "strace in C with ptrace single stepping, compared with strace 6.1, running on a Linux guest in the browser."
+
+[[project]]
+name = "ftrace"
+kind = "school"
+year = 2
+date = "2024-04"
+repo = "arthurepitech/ftrace"
+demo = "https://ftrace.adsdevelopment.site"
+summary = "The system calls, function calls and signals of a program, traced in C, running on a Linux guest in the browser."
+
+[[project]]
+name = "NanoTekSpice"
+kind = "school"
+year = 2
+date = "2024-02"
+repo = "arthurepitech/nanotekspice"
+summary = "A digital logic circuit simulator in C++."
+
+[[project]]
+name = "myFTP"
+kind = "school"
+year = 2
+date = "2024-02"
+repo = "arthurepitech/myftp"
+summary = "An FTP server in C following a subset of RFC 959."
+
+[[project]]
+name = "myTeams"
+kind = "school"
+year = 2
+date = "2024-03"
+repo = "arthurepitech/myteams"
+summary = "A multi client chat server and its command line client in C over TCP."
+
+[[project]]
+name = "my_marvin"
+kind = "school"
+year = 2
+date = "2024-03"
+repo = "arthurepitech/my_marvin"
+summary = "A Jenkins server configured entirely as code (JCasC, Job DSL), run in Docker."
+
+# Year 3
+
+[[project]]
+name = "GLaDOS"
+kind = "school"
+year = 3
+date = "2024-11"
+repo = "arthurepitech/glados"
+demo = "https://glados.adsdevelopment.site"
+summary = "A Lisp that behaves like Chez Scheme, and a language compiled to bytecode for a virtual machine, in Haskell, running in the browser."
+
+[[project]]
+name = "Whanos"
+kind = "school"
+year = 3
+date = "2024-11"
+repo = "arthurepitech/whanos"
+summary = "Detects the language of a repository, builds its image and deploys it on Kubernetes, with Jenkins, Ansible and k3s."
+
+# Year 5
+
+[[project]]
+name = "Project Legacy"
+kind = "school"
+year = 5
+date = "2026-09"
+repo = "Project-Legacy-22/Project-Legacy"
+demo = "https://project-legacy-web-five.vercel.app"
+demo_note = "The look of the app was not the goal: the work is in the repository."
+links = [{ label = "Project board", url = "https://github.com/orgs/Project-Legacy-22/projects/1" }]
+summary = "A team of four taking over a to-do app full of problems and handing it on clean and secure: a GitHub Project board, every change in a pull request reviewed by a teammate, 17 decision records so another team can pick it up, and the CI I mostly wrote (nine checks behind a SonarCloud quality gate)."
+
+# Personal projects
+
+[[project]]
+name = "Flag Atlas"
+kind = "personal"
+year = 5
+date = "2026-09"
+repo = "arthurepitech/flag-atlas"
+demo = "https://flags.adsdevelopment.site"
+summary = "A real time flag and map quiz for 2 to 16 players, against friends, the computer or AI models."
+
+[[project]]
+name = "Hosting platform"
+kind = "personal"
+year = 5
+date = "2026-10"
+demo = "https://status.adsdevelopment.site"
+summary = "Runs every demo on this page: signed images, deployments pulled by the server, health checks and a public status page."
+
+[[project]]
+name = "Leonida"
+kind = "personal"
+year = 5
+date = "2026-11"
+demo = "https://gta6.adsdevelopment.site"
+summary = "An interactive map and guide for GTA VI with progress tracking, accounts and real time sync in six languages."
