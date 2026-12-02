@@ -1,0 +1,12 @@
+# Lint and type settings for scripts/ and tests/ (no dependency: the scripts use the standard library).
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF", "EXE", "PL"]
+ignore = ["PLR2004"] # numbers in tests and month arithmetic read better inline
+
+[tool.mypy]
+strict = true
+mypy_path = "scripts"
