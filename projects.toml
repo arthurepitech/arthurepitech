@@ -176,7 +176,7 @@ kind = "school"
 year = 3
 date = "2024-11"
 repo = "arthurepitech/whanos"
-summary = "Detects the language of a repository, builds its image and deploys it on Kubernetes, with Jenkins, Ansible and k3s."
+summary = "Detects the language of a repository, builds its image and deploys it on Kubernetes, with Jenkins, Ansible, Helm and k3s."
 
 # Year 5
 
@@ -192,6 +192,14 @@ links = [{ label = "Project board", url = "https://github.com/orgs/Project-Legac
 summary = "A team of six taking over a to-do app full of problems and handing it on clean and secure: a GitHub Project board, every change in a pull request reviewed by a teammate, 22 decision records so another team can pick it up, and the CI I mostly wrote (nine checks behind a SonarCloud quality gate)."
 
 # Personal projects
+
+[[project]]
+name = "Portfolio"
+kind = "personal"
+year = 5
+date = "2026-12"
+demo = "https://adsdevelopment.site"
+summary = "My portfolio and business site in English, French and Spanish: each project explained with its diagrams, my path and the services I offer, deployed like the demos."
 
 [[project]]
 name = "Flag Atlas"

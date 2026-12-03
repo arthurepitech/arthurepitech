@@ -4,14 +4,22 @@ Engineering student at Epitech in Paris (Master's level, graduating in September
 CI/CD pipelines with security checks built in, deploy on Kubernetes, and integrate AI into
 software systems.
 
-Most of my professional work is private. During my current internship, I am building Jasmine
-Analytics alone, an analytics platform for an aerospace machining company.
+**[adsdevelopment.site](https://adsdevelopment.site)** shows my work in detail (diagrams,
+technologies, results), my path, and the services I offer companies through ADS Development: data
+and decisions, automation, custom software, infrastructure and security.
+
+Most of my professional work is private: the site describes it without client data. During my
+current internship, I am building Jasmine Analytics alone, an analytics platform for an aerospace
+machining company.
+
+From March 2027, I am looking for a six month contract to complete my degree (fixed term or
+permanent, VIE or end of studies internship), anywhere in the world.
 
 ## Projects
 
 My projects with public code or a live site, by year of study, then my personal projects. The
-demos on adsdevelopment.site are built by CI as signed container images and deployed
-automatically; their state is on the [status page](https://status.adsdevelopment.site).
+demos on the subdomains of adsdevelopment.site are built by CI as signed container images and
+deployed automatically; their state is on the [status page](https://status.adsdevelopment.site).
 
 <!-- projects:start -->
 ### At a glance
@@ -22,8 +30,8 @@ automatically; their state is on the [status page](https://status.adsdevelopment
 | [Year 2 (2023 to 2024)](#year-2-2023-to-2024) | 7 | 0 | 3 |
 | [Year 3 (2024 to 2025)](#year-3-2024-to-2025) | 3 | 0 | 2 |
 | [Year 4 (2025 to 2026)](#year-4-2025-to-2026) | 0 | 0 | 0 |
-| [Year 5 (2026 to 2027)](#year-5-2026-to-2027) | 1 | 3 | 4 |
-| **Total** | **17** | **3** | **13** |
+| [Year 5 (2026 to 2027)](#year-5-2026-to-2027) | 1 | 4 | 5 |
+| **Total** | **17** | **4** | **14** |
 
 ### Year 1 (2022 to 2023)
 
@@ -60,7 +68,7 @@ automatically; their state is on the [status page](https://status.adsdevelopment
 | --- | --- | --- | --- |
 | **GLaDOS** | A Lisp that behaves like Chez Scheme, and a language compiled to bytecode for a virtual machine, in Haskell, running in the browser. | [GitHub](https://github.com/arthurepitech/glados) | [glados.adsdevelopment.site](https://glados.adsdevelopment.site) |
 | **Gomoku** | A Gomoku AI in C++20 (PVS, Zobrist transposition table, VCF threat solver) implementing the Piskvork protocol and running in the browser with WebAssembly. | [GitHub](https://github.com/arthurepitech/gomoku) | [gomoku.adsdevelopment.site](https://gomoku.adsdevelopment.site) |
-| **Whanos** | Detects the language of a repository, builds its image and deploys it on Kubernetes, with Jenkins, Ansible and k3s. | [GitHub](https://github.com/arthurepitech/whanos) |  |
+| **Whanos** | Detects the language of a repository, builds its image and deploys it on Kubernetes, with Jenkins, Ansible, Helm and k3s. | [GitHub](https://github.com/arthurepitech/whanos) |  |
 
 ### Year 4 (2025 to 2026)
 
@@ -78,6 +86,7 @@ Exchange year at California State University San Marcos: computer security, netw
 
 | Project | Started | What it is | Code | Live site |
 | --- | --- | --- | --- | --- |
+| **Portfolio** | December 2026 | My portfolio and business site in English, French and Spanish: each project explained with its diagrams, my path and the services I offer, deployed like the demos. | Private, not accessible | [adsdevelopment.site](https://adsdevelopment.site) |
 | **Leonida** | November 2026 | An interactive map and guide for GTA VI with progress tracking, accounts and real time sync in six languages. | Private, not accessible | [gta6.adsdevelopment.site](https://gta6.adsdevelopment.site) |
 | **Hosting platform** | October 2026 | Runs every demo on this page: signed images, deployments pulled by the server, health checks and a public status page. | Private, not accessible | [status.adsdevelopment.site](https://status.adsdevelopment.site) |
 | **Flag Atlas** | September 2026 | A real time flag and map quiz for 2 to 16 players, against friends, the computer or AI models. | [GitHub](https://github.com/arthurepitech/flag-atlas) | [flags.adsdevelopment.site](https://flags.adsdevelopment.site) |
@@ -85,10 +94,11 @@ Exchange year at California State University San Marcos: computer security, netw
 
 ## Skills
 
-**Languages:** Python, TypeScript, C, C++, C#, Haskell, Bash, SQL  
-**Infrastructure:** Docker, Kubernetes, Argo CD, Terraform, Ansible, Google Cloud, Azure  
-**CI/CD and security:** GitLab CI, GitHub Actions, Jenkins, SonarCloud, Keycloak, Vault
+**Languages:** Python, TypeScript, C# and .NET, C, C++, Haskell, Bash, SQL, PowerShell  
+**Infrastructure:** Docker, Kubernetes, Helm, Argo CD, Terraform, Ansible, Cloudflare, Traefik, Google Cloud, Azure  
+**CI/CD and security:** GitHub Actions, GitLab CI, Jenkins, cosign, Trivy, gitleaks, SonarCloud, Keycloak (OIDC, SAML), Vault  
+**Data:** PostgreSQL, Redis, Prometheus and Grafana, ECharts
 
-[LinkedIn](https://www.linkedin.com/in/arthur-dossantos-tech/)
+[Website](https://adsdevelopment.site) · [LinkedIn](https://www.linkedin.com/in/arthur-dossantos-tech/)
 
 <!-- The project sections are written from projects.toml by scripts/render.py. -->
